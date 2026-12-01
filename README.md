@@ -5,7 +5,13 @@ A free, offline-first app for the morning and evening adhkar, a daily wird, and 
 **أذكاري**: تطبيق مجاني يعمل بدون إنترنت لأذكار الصباح والمساء، وورد يومي، وعدّاد للصلاة على النبي ﷺ. بدون إعلانات وبدون حسابات وبدون تتبع. صدقة جارية.
 
 - Live web app: https://adhkari-mohamed.github.io/
-- Android APK: see [Releases](https://github.com/adhkari-mohamed/adhkari/releases) (or the [direct download](https://github.com/adhkari-mohamed/adhkari-mohamed.github.io/releases/latest))
+- Android APK: [latest release](https://github.com/adhkari-mohamed/adhkari/releases/latest) (debug-signed, see Known limits)
+
+<p align="center">
+  <img src="https://github.com/adhkari-mohamed/adhkari/releases/download/v1.0.0/screenshot-adhkar.png" width="260" alt="Morning adhkar with tap counter">
+  <img src="https://github.com/adhkari-mohamed/adhkari/releases/download/v1.0.0/screenshot-wird.png" width="260" alt="Daily wird">
+  <img src="https://github.com/adhkari-mohamed/adhkari/releases/download/v1.0.0/screenshot-salawat.png" width="260" alt="Salawat tab">
+</p>
 
 ## Features
 
